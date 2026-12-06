@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Jungle Merav</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== Header ===== -->
+    <header>
+        <h1>Welcome to the Jungle!</h1>
+        <p class="subtitle">Click an animal or press its key to hear it</p>
+
+        <div class="controls">
+            <button id="music-btn" class="music-btn">🔊 Music On</button>
+            <p id="now-playing" class="now-playing">The jungle is waiting...</p>
+        </div>
+    </header>
+
+    <!-- ===== Animals ===== -->
+    <main>
+        <section class="animals">
+
+            <button class="animal" id="w">
+                <img src="images/LION.jpeg" alt="Lion">
+                <span class="name">Lion</span>
+                <span class="key">W</span>
+            </button>
+
+            <button class="animal" id="a">
+                <img src="images/ELEPHANT.jpeg" alt="Elephant">
+                <span class="name">Elephant</span>
+                <span class="key">A</span>
+            </button>
+
+            <button class="animal" id="s">
+                <img src="images/MONKEY.jpeg" alt="Monkey">
+                <span class="name">Monkey</span>
+                <span class="key">S</span>
+            </button>
+
+            <button class="animal" id="d">
+                <img src="images/PARROT.jpeg" alt="Parrot">
+                <span class="name">Parrot</span>
+                <span class="key">D</span>
+            </button>
+
+            <button class="animal" id="j">
+                <img src="images/TIGER.jpeg" alt="Tiger">
+                <span class="name">Tiger</span>
+                <span class="key">J</span>
+            </button>
+
+            <button class="animal" id="k">
+                <img src="images/FROG.jpeg" alt="Frog">
+                <span class="name">Frog</span>
+                <span class="key">K</span>
+            </button>
+
+            <button class="animal" id="l">
+                <img src="images/SNAKE.jpeg" alt="Snake">
+                <span class="name">Snake</span>
+                <span class="key">L</span>
+            </button>
+
+        </section>
+
+        <!-- ===== Counter ===== -->
+        <section class="stats">
+            <p>The jungle has made <span id="counter">0</span> sounds so far</p>
+            <button id="reset-btn" class="reset-btn">Reset counter</button>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <p>© Merav Shitrit | Jungle Project</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
